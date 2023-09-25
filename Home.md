@@ -1,5 +1,3 @@
-# Violets beneath a Rosewood Sky Wiki
-
 Welcome to the official wiki for "Violets beneath a Rosewood Sky," an emotionally charged text-based post-apocalyptic RPG. This wiki serves as a central hub for all documentation, guides, and information related to the development and gameplay of the game.
 
 ## Table of Contents
